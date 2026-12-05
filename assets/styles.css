@@ -1,7 +1,7 @@
 :root {
   color-scheme: light;
-  --ink: #202632;
-  --muted: #596474;
+  --ink: #171c24;
+  --muted: #343e4a;
   --line: #dfe5ed;
   --accent: #214f8a;
   --surface: #ffffff;
@@ -23,7 +23,7 @@ h1, h2, h3, h4, p { margin: 0; }
 .site-header nav a { color: var(--muted); font-size: .9rem; }
 .profile { display: grid; grid-template-columns: minmax(0, 1fr) 156px; gap: 56px; align-items: center; padding: 56px 0 48px; }
 .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; font-weight: 500; margin-bottom: 12px; }
-h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.5rem, 5vw, 3.35rem); font-weight: 400; letter-spacing: -.035em; line-height: 1.15; }
+h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.1rem, 4vw, 2.5rem); font-weight: 400; letter-spacing: -.025em; line-height: 1.15; }
 .role { color: var(--muted); margin-top: 14px; font-size: 1.05rem; }
 .profile-links { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 22px; font-size: .95rem; }
 .portrait-placeholder { display: grid; place-items: center; width: 156px; aspect-ratio: 4 / 5; border-radius: 10px; background: var(--soft); color: var(--accent); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 3.2rem; }
@@ -51,7 +51,7 @@ h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size
   .site-header nav { gap: 24px; }
   .profile { grid-template-columns: minmax(0, 1fr) 88px; gap: 16px; padding: 34px 0; align-items: start; }
   .eyebrow { font-size: .75rem; letter-spacing: .08em; }
-  h1 { font-size: 2.3rem; }
+  h1 { font-size: 2rem; }
   .portrait-placeholder { width: 88px; font-size: 2.1rem; margin-top: 8px; }
   .role { font-size: 1rem; }
   .section { padding: 26px 0; }
@@ -61,7 +61,7 @@ h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size
 @media (max-width: 360px) {
   .profile { grid-template-columns: minmax(0, 1fr) 64px; gap: 12px; }
   .portrait-placeholder { width: 64px; font-size: 1.7rem; }
-  h1 { font-size: 2rem; }
+  h1 { font-size: 1.85rem; }
 }
 @media (pointer: coarse) {
   .site-header a, .profile-links a, .publication-links a, .site-footer a { min-height: 44px; display: inline-flex; align-items: center; }
