@@ -3,254 +3,79 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ruijia Pang</title>
-  <meta name="description" content="Ruijia Pang's academic homepage">
-  <style>
-    :root {
-      --ink: #141414;
-      --muted: #5f6673;
-      --line: #d8dce3;
-      --link: #164f9f;
-      --surface: #ffffff;
-      --soft: #f5f7fb;
-      --shadow: 0 12px 30px rgba(31, 41, 55, 0.08);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      background: #ffffff;
-    }
-
-    body {
-      margin: 0;
-      color: var(--ink);
-      font-family: Georgia, "Times New Roman", Times, serif;
-      font-size: 20px;
-      line-height: 1.45;
-    }
-
-    a {
-      color: var(--link);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .page {
-      width: min(1160px, calc(100% - 44px));
-      margin: 0 auto;
-      padding: 56px 0 64px;
-    }
-
-    .profile {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 250px;
-      gap: 44px;
-      align-items: start;
-      margin-bottom: 58px;
-    }
-
-    .profile h1 {
-      margin: 0 0 30px;
-      font-size: 36px;
-      line-height: 1.12;
-      letter-spacing: 0;
-    }
-
-    .role {
-      margin: 0 0 12px;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .affiliation,
-    .email,
-    .links {
-      margin: 0 0 24px;
-    }
-
-    .portrait {
-      width: 250px;
-      aspect-ratio: 1;
-      object-fit: cover;
-      border: 1px solid var(--line);
-      background: var(--soft);
-    }
-
-    .section {
-      margin-top: 42px;
-    }
-
-    .section h2 {
-      margin: 0 0 14px;
-      padding-bottom: 4px;
-      border-bottom: 1px solid #aeb4bd;
-      font-size: 31px;
-      line-height: 1.2;
-    }
-
-    .bio p {
-      margin: 0 0 24px;
-    }
-
-    .publications {
-      display: grid;
-      grid-template-columns: minmax(0, 960px);
-      gap: 18px;
-      margin-top: 22px;
-    }
-
-    .pub-card {
-      display: grid;
-      grid-template-columns: 280px minmax(0, 1fr);
-      gap: 20px;
-      padding: 18px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--surface);
-      box-shadow: var(--shadow);
-    }
-
-    .pub-cover {
-      width: 280px;
-      aspect-ratio: 2.66;
-      border: 1px solid #cfd5df;
-      border-radius: 6px;
-      object-fit: cover;
-      background: var(--soft);
-    }
-
-    .pub-title {
-      margin: 0 0 8px;
-      font-size: 21px;
-      line-height: 1.24;
-      font-weight: 700;
-    }
-
-    .pub-authors,
-    .pub-venue {
-      margin: 0 0 8px;
-      color: var(--muted);
-      font-size: 16px;
-      line-height: 1.35;
-    }
-
-    .pub-venue {
-      color: #263241;
-      font-style: italic;
-    }
-
-    .pub-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 12px;
-    }
-
-    .pub-links a {
-      display: inline-flex;
-      align-items: center;
-      min-height: 28px;
-      padding: 3px 10px;
-      border: 1px solid #b8c4d6;
-      border-radius: 999px;
-      color: #123f7d;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 13px;
-      line-height: 1;
-    }
-
-    .pub-links a:hover {
-      border-color: var(--link);
-      text-decoration: none;
-    }
-
-    @media (max-width: 760px) {
-      body {
-        font-size: 18px;
-      }
-
-      .page {
-        width: min(100% - 28px, 1160px);
-        padding-top: 36px;
-      }
-
-      .profile {
-        grid-template-columns: 1fr;
-        gap: 22px;
-      }
-
-      .portrait {
-        width: min(220px, 70vw);
-        grid-row: 1;
-      }
-
-      .profile h1 {
-        font-size: 30px;
-      }
-
-      .role {
-        font-size: 21px;
-      }
-
-      .pub-card {
-        grid-template-columns: 1fr;
-        gap: 12px;
-      }
-
-      .pub-cover {
-        width: 100%;
-        max-width: 360px;
-      }
-    }
-  </style>
+  <meta name="color-scheme" content="light">
+  <title>Ruijia Pang | Beihang University</title>
+  <meta name="description" content="Ruijia Pang is a Ph.D. student at Beihang University. Academic profile, publications, and contact information.">
+  <link rel="canonical" href="https://pangrj.github.io/">
+  <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <main class="page">
-    <section class="profile">
-      <div>
-        <h1>Ruijia Pang</h1>
-        <p class="role">Ph.D. Student</p>
-        <p class="affiliation">Beihang University</p>
-        <p class="email">
-          Email:<br>
-          <a href="mailto:pangrj@buaa.edu.cn">pangrj@buaa.edu.cn</a>
-        </p>
-        <p class="links">
-          [<a href="#" aria-label="Google Scholar">Google Scholar</a>]
-          [<a href="#" aria-label="ORCID">ORCID</a>]
-          [<a href="https://github.com/pangrj" aria-label="GitHub">GitHub</a>]
-        </p>
-      </div>
-      <img class="portrait" src="assets/profile-placeholder.svg" alt="Portrait placeholder">
-    </section>
-
-    <section class="section bio">
-      <h2>Short Bio</h2>
-      <p>To be added.</p>
-    </section>
-
-    <section class="section">
-      <h2>Publications</h2>
-      <div class="publications">
-        <article class="pub-card">
-          <img class="pub-cover" src="assets/covers/embodied-cobodied-ai.jpg" alt="From embodied AI to cobodied AI figure">
-          <div>
-            <h3 class="pub-title">From embodied AI to cobodied AI: Foundations and frontiers</h3>
-            <p class="pub-authors">Feng Lu, <strong>Ruijia Pang</strong>, Bosong Qi, Qinping Zhao</p>
-            <p class="pub-venue">Virtual Reality &amp; Intelligent Hardware, 2026, 8(2): 131-171</p>
-            <div class="pub-links">
-              <a href="https://www.sciencedirect.com/science/article/pii/S2096579626000161">Paper</a>
-            </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="site-header">
+      <a class="wordmark" href="#main">Ruijia Pang</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="profile" aria-labelledby="name">
+        <div class="profile-copy">
+          <p class="eyebrow">Beihang University</p>
+          <h1 id="name">Ruijia Pang</h1>
+          <p class="role">Ph.D. Student</p>
+          <div class="profile-links" aria-label="Contact and profiles">
+            <a href="mailto:pangrj@buaa.edu.cn">Email</a>
+            <a href="https://github.com/pangrj">GitHub</a>
           </div>
-        </article>
+        </div>
+        <div class="portrait-placeholder" aria-hidden="true">Rp.</div>
+      </section>
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p>I am a Ph.D. student at Beihang University, affiliated with the State Key Laboratory of Virtual Reality Technology and Systems.</p>
+      </section>
+      <section class="section" id="publications" aria-labelledby="publications-title">
+        <h2 id="publications-title">Publications</h2>
+        <section class="publication-year" aria-labelledby="year-2027">
+          <h3 class="year" id="year-2027">2027</h3>
+          <ul class="publication-list">
+            <li>
+              <article class="publication">
+                <h4>ARI: A Training-Free Execution Engine for Arbitrary RoI Inference in Vision Models</h4>
+                <p class="authors"><strong>Ruijia Pang</strong>, Yifei Zhang, Feng Lu<sup aria-label="corresponding author">*</sup></p>
+                <p class="venue">AAAI Conference on Artificial Intelligence (AAAI), 2027. <span class="publication-status">Accepted.</span></p>
+              </article>
+            </li>
+          </ul>
+        </section>
+        <section class="publication-year" aria-labelledby="year-2026">
+          <h3 class="year" id="year-2026">2026</h3>
+          <ul class="publication-list">
+            <li>
+              <article class="publication">
+                <h4>From embodied AI to cobodied AI: Foundations and frontiers</h4>
+                <p class="authors">Feng Lu, <strong>Ruijia Pang</strong>, Bosong Qi, Qinping Zhao</p>
+                <p class="venue">Virtual Reality &amp; Intelligent Hardware, 8(2): 131–171, 2026.</p>
+                <div class="publication-links">
+                  <a href="https://www.sciencedirect.com/science/article/pii/S2096579626000161" aria-label="Read From embodied AI to cobodied AI: Foundations and frontiers">[Paper]</a>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </section>
+        <p class="author-note">* Corresponding author.</p>
+      </section>
+    </main>
+    <footer class="site-footer" id="contact" aria-label="Contact information">
+      <div>
+        <p>Ruijia Pang <span aria-hidden="true">·</span> Beihang University</p>
+        <a href="mailto:pangrj@buaa.edu.cn">pangrj@buaa.edu.cn</a>
       </div>
-    </section>
-  </main>
+      <p class="updated">Updated <time datetime="2026-12-06">December 2026</time></p>
+    </footer>
+  </div>
 </body>
 </html>
