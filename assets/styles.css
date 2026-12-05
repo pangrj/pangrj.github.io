@@ -14,7 +14,7 @@ a { color: var(--accent); text-decoration: none; text-underline-offset: 4px; }
 a:hover { text-decoration: underline; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 2px; }
 h1, h2, h3, h4, p { margin: 0; }
-.page { width: min(1000px, calc(100% - 80px)); margin: 0 auto; }
+.page { width: min(920px, calc(100% - 80px)); margin: 0 auto; }
 .skip-link { position: absolute; left: 24px; top: -100px; padding: 10px 16px; background: var(--surface); z-index: 2; }
 .skip-link:focus { top: 12px; }
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 26px 0 20px; border-top: 3px solid var(--accent); border-bottom: 1px solid var(--line); }
@@ -37,7 +37,7 @@ h2::before { content: ""; flex: 0 0 4px; height: .85em; background: var(--accent
 .publication-list { list-style: none; padding: 0; margin: 0; }
 .publication-list li + li { margin-top: 28px; }
 .publication h4 { color: #0c1016; font-size: 1.25rem; font-weight: 700; line-height: 1.4; }
-.authors { margin-top: 8px; color: var(--ink); font-size: 1.0625rem; font-weight: 500; }
+.authors { margin-top: 8px; color: var(--ink); font-size: 1.0625rem; font-weight: 400; }
 .authors strong { color: var(--ink); font-weight: 700; }
 .authors sup { font-size: .75em; line-height: 0; }
 .venue { margin-top: 5px; color: var(--muted); font-size: 1rem; font-weight: 500; }
